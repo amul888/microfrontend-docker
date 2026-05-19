@@ -1,0 +1,12 @@
+version: '3'
+
+services:
+  host-app:
+    build: ./host-app
+    ports:
+      - "5000:5000"
+
+  navbar-app:
+    build: ./navbar-app
+    ports:
+      - "5001:5001"
